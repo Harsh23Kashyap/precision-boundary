@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "raw_attempts_checked": 300,
+  "matched_comparisons_checked": 132,
+  "underlying_problems": 36,
+  "sat_canonical_runs": 24,
+  "answers": {
+    "delta-sat": 216,
+    "unsat": 84
+  },
+  "physical_epsilon_pass": {
+    "canonical": 96,
+    "fixed": 73,
+    "aware": 96
+  },
+  "aware_fix_fixed_fail": 23,
+  "aware_loss_fixed_pass": 0,
+  "by_scale": {
+    "1/1000": {
+      "comparisons": 24,
+      "fixed_pass": 1,
+      "aware_pass": 24,
+      "canonical_pass": 24
+    },
+    "1/10": {
+      "comparisons": 24,
+      "fixed_pass": 24,
+      "aware_pass": 24,
+      "canonical_pass": 24
+    },
+    "10": {
+      "comparisons": 24,
+      "fixed_pass": 24,
+      "aware_pass": 24,
+      "canonical_pass": 24
+    },
+    "1000": {
+      "comparisons": 24,
+      "fixed_pass": 24,
+      "aware_pass": 24,
+      "canonical_pass": 24
+    }
+  },
+  "method": "Standalone raw receipt/line parsing and direct exact family equations; no analysis imports; separate exact S-expression input checker also run",
+  "claim_scope": "Authored cases and chosen printed midpoints; no general solver improvement or safety claim"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sat-product-p2_1-e10000-s1_1000-aware",
+  "command": [
+    "dreal",
+    "--precision",
+    "1e-07",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-product-p2_1-e10000-s1_1000-aware.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038976259999969898,
+  "input_sha256": "7500197dcd772acb02a563333291f1045718a754fa996244305ec811d6ad80ff"
+}

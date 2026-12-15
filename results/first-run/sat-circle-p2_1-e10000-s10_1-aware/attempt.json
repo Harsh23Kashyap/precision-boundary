@@ -1,0 +1,18 @@
+{
+  "id": "sat-circle-p2_1-e10000-s10_1-aware",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.001",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-circle-p2_1-e10000-s10_1-aware.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.003910735999994586,
+  "input_sha256": "32dfb6d13a9b24f7bffdae922cbc439262cb230db5c3a635e62c3da6b484a4e8"
+}

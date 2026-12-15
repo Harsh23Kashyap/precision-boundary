@@ -1,0 +1,18 @@
+{
+  "id": "unsat-ellipse-p1_1-e100-canonical",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/unsat-ellipse-p1_1-e100-canonical.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038743710000090914,
+  "input_sha256": "7d70c96ab98bdb11232364b2abb21b0a03e5e9404a71537de1f11cf8dfb29804"
+}

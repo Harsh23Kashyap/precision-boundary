@@ -1,0 +1,18 @@
+{
+  "id": "unsat-circle-p1_1-e100-s1000_1-aware",
+  "command": [
+    "dreal",
+    "--precision",
+    "10.0",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/unsat-circle-p1_1-e100-s1000_1-aware.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.003859448000000043,
+  "input_sha256": "ae07b501297a92cee4acbb71fe970608e9fd1ef25c85210d358237b1196d0ce4"
+}

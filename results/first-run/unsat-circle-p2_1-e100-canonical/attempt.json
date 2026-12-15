@@ -1,0 +1,18 @@
+{
+  "id": "unsat-circle-p2_1-e100-canonical",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/unsat-circle-p2_1-e100-canonical.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.003854574000001776,
+  "input_sha256": "e0aa917798b1093c6319945a899cb16bdc7e8274d0da962c0f4794a1e505022b"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sat-circle-p1_1-e100-canonical",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-circle-p1_1-e100-canonical.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038544849999908593,
+  "input_sha256": "c092a9e3b651a660ae4c263c52307cb10251e9450487e8b98a38726da1cdfb54"
+}

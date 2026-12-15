@@ -1,0 +1,18 @@
+{
+  "id": "sat-product-p1_2-e10000-canonical",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.0001",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-product-p1_2-e10000-canonical.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038906900000057476,
+  "input_sha256": "af1fb4c8b771d6adbf129b61e341aa9333ba5a850677827bf8697c0d1808f86b"
+}

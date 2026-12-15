@@ -1,0 +1,18 @@
+{
+  "id": "sat-ellipse-p1_1-e10000-s10_1-aware",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.001",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-ellipse-p1_1-e10000-s10_1-aware.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038861249999939673,
+  "input_sha256": "298d682510633394c83ec041290f20f4d60b5b19d0652c2c0b4e3fb9088daafa"
+}

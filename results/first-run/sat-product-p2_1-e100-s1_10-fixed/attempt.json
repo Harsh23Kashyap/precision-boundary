@@ -1,0 +1,18 @@
+{
+  "id": "sat-product-p2_1-e100-s1_10-fixed",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-product-p2_1-e100-s1_10-fixed.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0038578810000018393,
+  "input_sha256": "519a9a09935bca29527b5b3fe5a7914189e225821cd7f52ce0ad48c9e8b5735f"
+}

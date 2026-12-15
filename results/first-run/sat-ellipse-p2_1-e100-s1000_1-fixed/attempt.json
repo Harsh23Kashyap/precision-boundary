@@ -1,0 +1,18 @@
+{
+  "id": "sat-ellipse-p2_1-e100-s1000_1-fixed",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-ellipse-p2_1-e100-s1000_1-fixed.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0039523550000097885,
+  "input_sha256": "91770a829a7447412990164ea944619ee66fcb761e00563d9cf65f6562cea5fd"
+}

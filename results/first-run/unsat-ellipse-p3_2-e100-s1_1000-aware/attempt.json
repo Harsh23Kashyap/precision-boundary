@@ -1,0 +1,18 @@
+{
+  "id": "unsat-ellipse-p3_2-e100-s1_1000-aware",
+  "command": [
+    "dreal",
+    "--precision",
+    "1e-05",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/unsat-ellipse-p3_2-e100-s1_1000-aware.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.0039066009999970674,
+  "input_sha256": "5a178e5c5f97a375a546a84481496ae30b6469a08b70734c86dec3b2978a8a23"
+}

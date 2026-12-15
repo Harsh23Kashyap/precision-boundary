@@ -1,0 +1,18 @@
+{
+  "id": "unsat-product-p1_1-e100-s1000_1-fixed",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.01",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/unsat-product-p1_1-e100-s1000_1-fixed.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.003886011000005851,
+  "input_sha256": "78f5536ea166a6a92d89a213419be3ec5323730174657a6c159eb73a45a6643d"
+}

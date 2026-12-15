@@ -1,0 +1,18 @@
+{
+  "id": "sat-ellipse-p2_1-e10000-canonical",
+  "command": [
+    "dreal",
+    "--precision",
+    "0.0001",
+    "--produce-models",
+    "--jobs",
+    "1",
+    "--random-seed",
+    "0",
+    "/work/inputs/sat-ellipse-p2_1-e10000-canonical.smt2"
+  ],
+  "status": "exited",
+  "exit": 0,
+  "seconds": 0.003882293000003756,
+  "input_sha256": "29d47858882f6c75082905b9ac95d6dccff638ce359767263ea20481fc238892"
+}
