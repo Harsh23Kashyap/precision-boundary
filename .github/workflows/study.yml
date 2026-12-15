@@ -1,0 +1,40 @@
+name: Frozen residual scaling study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify frozen inputs and independent exact encodings
+        run: |
+          python3 - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          for name,sha in json.loads(Path('STUDY_FREEZE.json').read_text())['files'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==sha,name
+          PY
+          python3 scripts/exact_reference.py cohort.json inputs
+      - name: Pull immutable verified solver image
+        run: docker pull dreal/dreal4@sha256:6ec1d55b0eb5262dc9efb9f20e910ef997cee308ecad9d32a9a98ee0098b57d4
+      - name: Execute each first attempt without outcome analysis
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/precision-study"
+          mkdir -p "$stage/output"
+          cp cohort.json "$stage/"
+          cp scripts/run_study.py "$stage/"
+          cp -r inputs "$stage/"
+          cp PROTOCOL.md STUDY_FREEZE.json "$stage/output/"
+          docker image inspect dreal/dreal4@sha256:6ec1d55b0eb5262dc9efb9f20e910ef997cee308ecad9d32a9a98ee0098b57d4 > "$stage/output/image-inspect.json"
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --cpus 1 --memory 1g --user "$(id -u):$(id -g)" --tmpfs /tmp:rw,nosuid,nodev,size=64m --workdir /work --mount "type=bind,source=$stage,target=/work,readonly" --mount "type=bind,source=$stage/output,target=/work/output" dreal/dreal4@sha256:6ec1d55b0eb5262dc9efb9f20e910ef997cee308ecad9d32a9a98ee0098b57d4 python3 /work/run_study.py > "$stage/output/progress.log" 2> "$stage/output/runner-stderr.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: precision-boundary-first-study
+          path: ${{ runner.temp }}/precision-study/output/
+          if-no-files-found: error

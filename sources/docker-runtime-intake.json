@@ -1,0 +1,16 @@
+{
+  "repository": "dreal/dreal4",
+  "requested_tag": "latest",
+  "manifest_digest": "sha256:6ec1d55b0eb5262dc9efb9f20e910ef997cee308ecad9d32a9a98ee0098b57d4",
+  "manifest_sha256": "6ec1d55b0eb5262dc9efb9f20e910ef997cee308ecad9d32a9a98ee0098b57d4",
+  "media_type": "application/vnd.docker.distribution.manifest.v2+json",
+  "downloaded_layers": false,
+  "executed": "version/help only in restricted cloud container",
+  "solver_version_unverified": false,
+  "observed_version": "4.21.06.1",
+  "availability_run": 49642319159,
+  "availability_result": "success",
+  "source_tag_matching_version": "4.21.06.1",
+  "source_revision_matching_version": "1073e1a3fee73cc1212234dfed6f01fb76d1f2eb",
+  "binary_source_reproducible_build_proven": false
+}

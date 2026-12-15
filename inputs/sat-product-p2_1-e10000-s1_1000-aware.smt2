@@ -1,0 +1,8 @@
+(set-logic QF_NRA)
+(declare-fun x () Real)
+(declare-fun y () Real)
+(assert (and (<= (/ 1 4) x) (<= x 4)))
+(assert (and (<= (/ 1 4) y) (<= y 4)))
+(assert (= (* (/ 1 1000) (- (* x y) 2)) 0))
+(check-sat)
+(exit)
