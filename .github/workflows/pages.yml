@@ -28,13 +28,14 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _site
       - name: Wait for artifact metadata visibility
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for attempt in 1 2 3 4 5 6; do
-            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name == "github-pages")] | length')
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name == "github-pages-${{ github.run_attempt }}")] | length')
             if [ "$count" -gt 0 ]; then exit 0; fi
             sleep 3
           done
@@ -42,3 +43,5 @@ jobs:
           exit 1
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
